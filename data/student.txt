@@ -1,0 +1,11 @@
+101,john,cs,85
+102,alice,it,90
+103,babu,cs,78
+104,rakshith,ee,88
+105,muni,me,76
+106,vinay,cs,85
+107,sagar,ee,75
+108,shiva,me,70
+109,ganesh,cc,55
+110,naga,ee,65
+111,abhi,me,77
